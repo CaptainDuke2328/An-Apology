@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#f8d7e3,#e3f0ff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card{
+    width:420px;
+    padding:40px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    text-align:center;
+    animation:fadeIn 2s ease;
+}
+
+h1{
+    color:#ff4f81;
+}
+
+p{
+    line-height:1.7;
+    color:#444;
+    font-size:16px;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:#ff4f81;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card" id="page1">
+<h1>Hey JAANNUUU</h1>
+<p>
+I know I hurt you with my words.  
+And the truth is… I hate the fact that I was the reason for your pain.
+</p>
+
+<button onclick="next()">Read what’s in my heart</button>
+</div>
+
+<div class="card hidden" id="page2">
+<h1>I'm Truly Sorry</h1>
+
+<p>
+Sometimes anger speaks louder than the heart,  
+and that’s exactly what happened.
+
+But the moment the words left my mouth,  
+I realized I hurt the person I care about the most.
+</p>
+
+<p>
+You didn’t deserve that version of me.  
+You deserved patience, understanding, and love.
+</p>
+
+<p>
+The fact that you forgave me shows how big your heart is…  
+and honestly it makes me love you even more.
+</p>
+
+<button onclick="next2()">One more thing</button>
+</div>
+
+<div class="card hidden" id="page3">
+<h1>A Promise</h1>
+
+<p>
+I can’t change what I said in that moment,  
+but I can promise to grow from it.
+</p>
+
+<p>
+I don’t just want to love you…  
+I want to love you **better**.
+</p>
+
+<p>
+Thank you for giving me another chance.  
+You mean more to me than my ego, my anger, or any stupid moment.
+</p>
+
+<p><b>I love you. Always.</b> ❤️</p>
+
+</div>
+
+<script>
+function next(){
+document.getElementById("page1").classList.add("hidden");
+document.getElementById("page2").classList.remove("hidden");
+}
+
+function next2(){
+document.getElementById("page2").classList.add("hidden");
+document.getElementById("page3").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
+```
